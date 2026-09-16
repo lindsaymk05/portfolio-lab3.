@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lindsay Kerchner | Digital Media Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #f8f5ef;
+    }
+    header {
+      background: #5b1f2a;
+      color: white;
+      padding: 55px 20px 40px;
+      text-align: center;
+    }
+    header h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 3rem;
+      margin-bottom: 8px;
+    }
+    header p { font-size: 1.1rem; }
+    nav {
+      background: #222;
+      text-align: center;
+      padding: 14px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: bold;
+    }
+    nav a:hover, nav a:focus { text-decoration: underline; }
+    a:focus {
+      outline: 3px solid #eeba2b;
+      outline-offset: 3px;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    section {
+      background: white;
+      margin-bottom: 30px;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+    .profile-photo {
+      width: 100%;
+      max-width: 300px;
+      display: block;
+      border-radius: 10px;
+    }
+    .hero h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #7b1220;
+      font-size: 2.6rem;
+      margin: 8px 0 18px;
+    }
+    .eyebrow {
+      color: #7b1220;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 0.95rem;
+    }
+    .gold-line {
+      width: 90px;
+      height: 4px;
+      background: #eeba2b;
+      margin-bottom: 22px;
+    }
+    .section-title {
+      font-family: Georgia, "Times New Roman", serif;
+      text-align: center;
+      color: #7b1220;
+      font-size: 2.3rem;
+      margin-bottom: 25px;
+      border-bottom: 3px solid #eeba2b;
+      padding-bottom: 8px;
+    }
+    h3 {
+      color: #5b1f2a;
+      margin: 20px 0 8px;
+    }
+    ul { margin: 10px 0 0 22px; }
+    li { margin-bottom: 7px; }
+    .experience { margin-bottom: 24px; }
+    .experience:last-child { margin-bottom: 0; }
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .work-card {
+      background: #f8f5ef;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #ddd;
+    }
+    .work-card img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      display: block;
+    }
+    .caption { padding: 16px; }
+    .caption h3 { margin-top: 0; }
+    footer {
+      text-align: center;
+      background: #222;
+      color: white;
+      padding: 25px 15px;
+    }
+    @media (max-width: 850px) {
+      .work-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      header h1 { font-size: 2.2rem; }
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .profile-photo { margin: 0 auto; }
+      .gold-line {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .work-grid { grid-template-columns: 1fr; }
+      .work-card img { height: auto; }
+      nav a {
+        display: inline-block;
+        margin: 5px 8px;
+      }
+      section { padding: 25px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Lindsay Kerchner</h1>
+  <p>Communication Major | Sports Media Minor</p>
+  <p>Alvernia University | Expected Graduation May 2027</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#work">My Work</a>
+</nav>
+
+<main>
+
+  <section id="about" class="hero">
+    <div>
+      <img src="profile.png"
+           alt="Professional portrait of Lindsay Kerchner"
+           class="profile-photo">
+    </div>
+
+    <div>
+      <p class="eyebrow">COMMUNICATION MAJOR | SPORTS MEDIA MINOR</p>
+      <h2>Lindsay Kerchner</h2>
+      <div class="gold-line"></div>
+      <p>
+        I am a junior at Alvernia University studying Communication with a
+        Sports Media minor. I am interested in digital media marketing,
+        social media, sports media, graphic design, photography, and video
+        production. I enjoy creating digital content that connects people
+        with sports and organizations.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <ul>
+      <li>Social media content creation</li>
+      <li>Social media marketing</li>
+      <li>Graphic design</li>
+      <li>Photography</li>
+      <li>Video editing</li>
+      <li>Livestream production</li>
+      <li>Live camera operation</li>
+      <li>Canva</li>
+      <li>Adobe Photoshop</li>
+      <li>Adobe Premiere</li>
+      <li>CapCut</li>
+      <li>Instagram, TikTok, Facebook, and LinkedIn</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="experience">
+      <h3>In The Net Sports Complex — Marketing Intern</h3>
+      <p><strong>Summer 2026</strong></p>
+      <ul>
+        <li>Created social media posts for Instagram, TikTok, Facebook, LinkedIn, and other platforms.</li>
+        <li>Created social media content and graphics for the sports complex.</li>
+      </ul>
+    </div>
+
+    <div class="experience">
+      <h3>Alvernia University Athletics — Game Day Operations</h3>
+      <ul>
+        <li>Worked game day operations for university athletic events.</li>
+        <li>Produced livestreams and worked live cameras.</li>
+        <li>Took sports photography and created visual content.</li>
+      </ul>
+    </div>
+
+    <div class="experience">
+      <h3>Alvernia University Athletics — Athletics Graphics</h3>
+      <ul>
+        <li>Created graphics for Alvernia University sports teams.</li>
+        <li>Created social media content for athletics.</li>
+      </ul>
+    </div>
+
+    <div class="experience">
+      <h3>Under Armour — Sales Associate</h3>
+      <p><strong>May 2025–Present</strong></p>
+      <ul>
+        <li>Work as a sales associate in a sports retail environment.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2 class="section-title">My Work</h2>
+
+    <div class="work-grid">
+
+      <article class="work-card">
+        <img src="captains.png"
+             alt="Alvernia women's lacrosse captains graphic">
+        <div class="caption">
+          <h3>Women's Lacrosse Captains</h3>
+          <p>Social media graphic created for Alvernia University Women's Lacrosse.</p>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <img src="team-gpa.jpg"
+             alt="Alvernia women's lacrosse team GPA graphic">
+        <div class="caption">
+          <h3>Team GPA Graphic</h3>
+          <p>Academic achievement graphic created for Alvernia University Women's Lacrosse.</p>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <img src="game-day.jpg"
+             alt="Alvernia women's lacrosse game day graphic">
+        <div class="caption">
+          <h3>Game Day Graphic</h3>
+          <p>Game day social media graphic created for Alvernia University Women's Lacrosse.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Lindsay Kerchner | Alvernia University</p>
+</footer>
+
+</body>
+</html>
