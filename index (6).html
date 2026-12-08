@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lindsay Kerchner's communication, digital media, and sports media portfolio.">
+  <title>Lindsay Kerchner | Digital Media Portfolio</title>
+  <style>
+    :root {
+      --sage: #879b83;
+      --sage-dark: #526b58;
+      --sage-light: #e8e9df;
+      --cream: #f7f6f0;
+      --charcoal: #303630;
+      --white: #fff;
+      --muted: #687168;
+      --shadow: 0 8px 26px rgba(48,54,48,.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.65; color: var(--charcoal); background: var(--cream); }
+    a { color: var(--sage-dark); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--sage-dark); outline-offset: 3px; }
+    .hero { background: linear-gradient(135deg, var(--sage-dark), var(--sage)); color: white; text-align: center; padding: 76px 20px 64px; }
+    .hero .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; font-weight: bold; margin-bottom: 12px; opacity: .92; }
+    .hero h1 { font-size: clamp(2.35rem, 6vw, 3.7rem); line-height: 1.12; margin-bottom: 12px; }
+    .hero .subtitle { font-size: clamp(1rem, 2.5vw, 1.25rem); }
+    .hero .school { margin-top: 8px; opacity: .92; }
+    nav { position: sticky; top: 0; z-index: 20; background: var(--charcoal); padding: 13px 12px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 22px; }
+    nav a { color: white; text-decoration: none; font-size: .92rem; font-weight: bold; }
+    nav a:hover { color: #dce5d8; text-decoration: underline; }
+    main { max-width: 1080px; margin: auto; padding: 34px 20px 54px; }
+    section { background: var(--white); border: 1px solid #e6e8df; border-radius: 16px; padding: clamp(22px, 4vw, 36px); margin-bottom: 25px; box-shadow: var(--shadow); }
+    h2 { color: var(--sage-dark); font-size: 1.7rem; margin-bottom: 18px; padding-bottom: 9px; border-bottom: 2px solid var(--sage-light); }
+    h3 { color: var(--charcoal); font-size: 1.12rem; margin: 4px 0 6px; }
+    p { margin-bottom: 12px; }
+    ul { margin: 8px 0 14px 22px; }
+    li { margin-bottom: 6px; }
+    .intro { font-size: 1.08rem; }
+    .muted, .date { color: var(--muted); }
+    .date { font-size: .92rem; font-weight: bold; margin-bottom: 8px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 17px; }
+    .pill { background: var(--sage-light); color: var(--sage-dark); border-radius: 99px; padding: 6px 12px; font-size: .86rem; font-weight: bold; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px,1fr)); gap: 10px; list-style: none; margin: 0; }
+    .skills li { background: var(--cream); border: 1px solid #e6e8df; border-radius: 9px; padding: 10px 12px; margin: 0; }
+    .timeline-item { border-left: 4px solid var(--sage); padding: 2px 0 4px 18px; margin: 0 0 24px; }
+    .timeline-item:last-child { margin-bottom: 0; }
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 18px; }
+    .project-card { border: 1px solid #e3e7df; border-radius: 13px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+    .project-art { min-height: 148px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 22px; color: white; background: linear-gradient(135deg, var(--sage-dark), var(--sage)); }
+    .project-art span { font-size: 1.35rem; font-weight: bold; letter-spacing: .02em; }
+    .project-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .project-body p { font-size: .95rem; }
+    .project-body .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 8px; }
+    .button { display: inline-block; background: var(--sage-dark); color: white; border-radius: 8px; padding: 9px 13px; font-weight: bold; font-size: .9rem; text-decoration: none; }
+    .button:hover { background: var(--charcoal); }
+    .case-study { margin-top: 13px; padding-top: 12px; border-top: 1px solid #e7e9e2; }
+    .case-study h4 { color: var(--sage-dark); margin: 8px 0 4px; }
+    .reflection { background: var(--sage-light); border-radius: 12px; padding: 20px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    footer { text-align: center; padding: 26px 15px; background: var(--charcoal); color: white; }
+    footer p { margin: 0; }
+    @media (max-width: 600px) {
+      .hero { padding: 56px 18px 46px; }
+      nav { gap: 8px 14px; }
+      nav a { font-size: .85rem; }
+      main { padding: 22px 13px 38px; }
+      section { border-radius: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Communication • Digital Media • Sports</p>
+    <h1>Lindsay Kerchner</h1>
+    <p class="subtitle">Communication / Media Design &amp; Production</p>
+    <p class="school">Sports Media Marketing Minor | Alvernia University</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">AI 101 Projects</a>
+    <a href="#reflection">Reflection</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="intro">I am a Communication and Media Design &amp; Production student at Alvernia University with a minor in Sports Media Marketing. I enjoy creating digital content, graphics, photography, videos, and social media posts that help tell a story and connect with an audience.</p>
+      <p>My experience includes working with Alvernia Athletics, creating sports content, and developing projects in digital media and marketing. I am interested in digital media marketing, social media, sports media, graphic design, photography, and video production. I also enjoy learning new tools and finding ways to use technology to make creative work more effective.</p>
+      <h3>AI Use Statement</h3>
+      <p>I use AI as a tool to brainstorm, organize ideas, create first drafts, and help with technical tasks. In my class projects, AI supported parts of the coding, visual creation, and video production process. I made the main creative decisions, chose the direction of each project, reviewed the results, and made changes based on testing and feedback. I do not consider an AI-generated result finished just because a tool produced it. I still need to check the work, make sure it fits the goal, and take responsibility for the final version.</p>
+      <div class="pill-row"><span class="pill">Digital Media</span><span class="pill">Social Media</span><span class="pill">Sports Content</span><span class="pill">Graphic Design</span><span class="pill">Photography &amp; Video</span></div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline-item">
+        <h3>Alvernia University</h3>
+        <p><strong>Bachelor of Arts, Communication / Media Design &amp; Production</strong></p>
+        <p><strong>Minor:</strong> Sports Media Marketing</p>
+        <p class="date">August 2023 – May 2027 (Expected)</p>
+        <p><strong>GPA:</strong> 3.8</p>
+        <p><strong>Honor:</strong> Lambda Pi Eta National Communication Honor Society Member</p>
+        <p><strong>Relevant coursework:</strong> Graphic Design &amp; Illustration, Social Media Marketing, Sports Media Marketing, Multimedia Creation &amp; Publication, Broadcasting/Electronic Media, Writing for the Media, Public Relations, and Digital Publication Production.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Digital Media Production</li><li>Graphic Design</li><li>Social Media Marketing</li><li>Photography</li>
+        <li>Videography</li><li>Writing for Media &amp; Marketing</li><li>Digital Storytelling</li><li>Brand Communication</li>
+        <li>Adobe Illustrator</li><li>Adobe Photoshop</li><li>Adobe Premiere Pro</li><li>Canva</li>
+        <li>Microsoft Office</li><li>Microsoft Excel</li><li>Basic Video Editing</li><li>Team Collaboration</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Professional Experience</h2>
+      <div class="timeline-item">
+        <h3>Alvernia University Athletics — Sports Media Coordinator / Work Study</h3>
+        <p class="date">August 2025 – Present</p>
+        <ul>
+          <li>Assist with game-day communication operations, including scoreboard management, public announcements, and equipment setup.</li>
+          <li>Capture photography and video at athletic events for media coverage and university channels.</li>
+          <li>Create graphics and digital content for athletics communications and social media.</li>
+          <li>Work with the Sports Information team to support event operations and accurate reporting.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>In The Net Sports Complex — Marketing Communications Intern</h3>
+        <p class="date">Summer 2026</p>
+        <ul>
+          <li>Created short-form social media content and promotional graphics for tournaments and facility events.</li>
+          <li>Used photography, video, and Canva to support event promotion and digital communication.</li>
+          <li>Helped organize and produce content for sports audiences across social platforms.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>Under Armour Sportswear — Sales Associate</h3>
+        <p class="date">May 2025 – Present | Hershey, PA</p>
+        <ul>
+          <li>Communicate product knowledge and help customers find apparel and footwear that fit their needs.</li>
+          <li>Represent the Under Armour brand through customer service and athlete-focused engagement.</li>
+          <li>Support merchandising, inventory organization, and store presentation.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>Fast Lane Auto Wash — Technology Representative</h3>
+        <p class="date">May 2024 – August 2024 | Harrisburg, PA</p>
+        <ul>
+          <li>Helped customers transition to a new mobile application by providing clear instructions and technical support.</li>
+          <li>Used Microsoft Excel to track customer transitions and maintain organized records.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>AI 101 Featured Projects</h2>
+      <p>These projects show how I used AI to support different types of creative and technical work while making my own decisions about the final results.</p>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-art"><span>GLOW RUSH<br>Midnight Garden</span></div>
+          <div class="project-body">
+            <h3>Glow Rush — Browser Game</h3>
+            <p>A short arcade game where players collect 15 glowing seeds in a nighttime garden while avoiding bugs and protecting their three hearts.</p>
+            <div class="links"><a class="button" href="https://lindsaymk05.github.io/glow-rush-game/" target="_blank" rel="noopener noreferrer">Play the Game</a></div>
+            <div class="case-study">
+              <h4>Case Study</h4>
+              <p>I developed Glow Rush as a one-screen arcade game with a nighttime garden theme. I started by creating a game design document that explained the goal, audience, controls, rules, and visual direction. I then organized the work into tasks for an AI coding agent and used those instructions to create the first playable version. The game lets players move around the garden, collect 15 glowseeds, and avoid bugs while trying to finish before time runs out.</p>
+              <p>After the first version was created, I tested the game and used feedback to identify areas that could be clearer or work better. I focused on making the controls easier to understand and improving the experience after a player gets hit. The process showed me that a working first version is only a starting point. Testing helped me see what needed to change before considering the game finished.</p>
+              <p><strong>AI Use:</strong> AI assisted with generating the original game code and visual effects. I created the concept and design requirements, reviewed the code and gameplay, tested the game, and made decisions about revisions.</p>
+              <p><strong>What I would do next:</strong> I would add more levels, sound effects, and additional ways to customize the game.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art"><span>GAMEDAY<br>CONTENT PLANNER</span></div>
+          <div class="project-body">
+            <h3>GameDay Content Planner</h3>
+            <p>An interactive planning tool designed to help organize social media content around a sports game day.</p>
+            <div class="links"><a class="button" href="https://lindsaymk05.github.io/ai101-midterm-gameday-content-planner/" target="_blank" rel="noopener noreferrer">View Planner</a></div>
+            <div class="case-study">
+              <h4>Case Study</h4>
+              <p>For this project, I created a GameDay Content Planner to help organize the different pieces of content that go into covering a sporting event. I wanted the project to connect with my interests in sports media and social media marketing. The planner was designed as a practical tool for thinking ahead about what content should be prepared and when it should be posted.</p>
+              <p>I used AI to help develop and refine the project, then tested the required features as part of the assignment. The project helped me practice giving clear instructions, checking whether the finished tool worked as expected, and thinking about how a digital product should be organized for someone using it.</p>
+              <p><strong>AI Use:</strong> AI supported planning and development. I made the project decisions, reviewed the output, and completed the required testing. The project passed its five required tests.</p>
+              <p><strong>What I would do next:</strong> I would add more options for different sports, allow users to save reusable templates, and make it easier to share a content plan with a team.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art"><span>ALVERNIA<br>ATHLETICS REDESIGN</span></div>
+          <div class="project-body">
+            <h3>Alvernia Athletics Website Redesign</h3>
+            <p>A student redesign concept for the Alvernia Golden Wolves athletics website, focused on clearer navigation and finding team information.</p>
+            <div class="links"><a class="button" href="https://lindsaymk05.github.io/alvernia-athletics-redesign/" target="_blank" rel="noopener noreferrer">View Redesign</a></div>
+            <div class="case-study">
+              <h4>Case Study</h4>
+              <p>I chose the Alvernia Athletics website because I already have experience working with the athletics department and understand the type of information student-athletes and fans look for. I wanted the redesign to make the athletics programs easier to explore while keeping the Golden Wolves identity. The concept includes a sports directory, search and filter options, links to team pages, and sections for schedules, news, and athletics resources.</p>
+              <p>I used AI as a coding assistant while developing the site and made decisions about the layout, branding, content, and features. I also had a classmate test the website and used that feedback to check whether the main features were working. This project helped me understand how design choices and navigation can affect the way people use a website.</p>
+              <p><strong>AI Use:</strong> AI assisted with website code and troubleshooting. I chose the redesign direction, selected the content and visual elements, reviewed the site, and tested its features. This is an independent student concept and is not an official Alvernia website.</p>
+              <p><strong>What I would do next:</strong> I would test the redesign with more students and athletics staff and continue improving the mobile layout and accessibility.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art"><span>A DAY WITHOUT<br>SOCIAL MEDIA</span></div>
+          <div class="project-body">
+            <h3>A Day Without Social Media — Short Film</h3>
+            <p>A short visual story encouraging college students to put their phones away and be more present with people and experiences around them.</p>
+            <video controls preload="metadata" style="width:100%;border-radius:10px;margin:8px 0 12px;background:#303630;" aria-label="A Day Without Social Media short film">
+              <source src="A_Day_Without_Social_Media.mp4" type="video/mp4">
+              Your browser does not support the video element.
+            </video>
+            <div class="links"><a class="button" href="A_Day_Without_Social_Media.mp4" target="_blank" rel="noopener noreferrer">Open Short Film</a></div>
+            <div class="case-study">
+              <h4>Case Study</h4>
+              <p>My short film focuses on how often college students check social media and how taking a break can help them reconnect with the people and experiences around them. I planned the story in three parts: a student scrolling on a phone, choosing to put the phone away while walking around campus, and spending time with friends. I wanted the message to feel relatable and easy to understand in a short amount of time.</p>
+              <p>I used AI-generated visuals and synthetic narration to help bring the idea to life. I made the creative decisions about the message, scene order, captions, and narration. I also revised the direction of the campus scene so the change in the student's behavior was clearer. This helped make the transition from scrolling to being present easier to follow.</p>
+              <p><strong>AI Use:</strong> AI was used to generate the visual scenes and synthetic narration. I developed the story idea, prompts, sequence, and final creative direction.</p>
+              <p><strong>What I would do next:</strong> I would experiment with more camera movement and add a few more details that make the story feel even more personal.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="ai-resume">
+      <h2>AI &amp; Digital Project Experience</h2>
+      <ul>
+        <li>Developed an interactive browser game by creating a game design document, organizing AI coding tasks, and revising the project through playtesting.</li>
+        <li>Built a sports-focused GameDay Content Planner and completed five required feature tests.</li>
+        <li>Created a student concept redesign of the Alvernia Athletics website with searchable and filterable team information.</li>
+        <li>Produced a short AI-assisted visual story using generated imagery and synthetic narration.</li>
+      </ul>
+    </section>
+
+    <section id="reflection">
+      <h2>Final Reflection</h2>
+      <div class="reflection">
+        <p>Throughout AI 101, I learned how to use AI as a tool to help with creative ideas, problem solving, and building projects. At the beginning of the course, I had some experience using AI, but I did not fully understand how much it could help with different types of work. As the semester went on, I became more comfortable using AI to develop ideas, create content, and work through challenges.</p>
+        <p>One of the biggest projects I worked on was Glow Rush, a game I created with help from AI. This project taught me that creating something with AI still takes planning, testing, and making your own decisions. I started with a game design document, broke the project into tasks, and used an AI coding agent to help build the first version. After testing the game and getting feedback, I made changes to improve the controls and overall experience. I learned that the first version is not always going to be perfect, and that feedback is important when improving a project.</p>
+        <p>I also worked on my GameDay Content Planner and redesigned the Alvernia Athletics website. These projects allowed me to connect what I learned in class with my interest in communications, digital media, and sports. I enjoyed being able to create projects that relate to things I could use in a future career. My short film, A Day Without Social Media, also gave me a chance to work with AI in a more creative way and think about how a story can be communicated through video.</p>
+        <p>Something I learned throughout this course is that AI works best when I give it clear instructions and take the time to review what it creates. I cannot just accept the first result and expect it to be exactly what I want. I still need to make decisions, check for mistakes, and make changes based on my own ideas.</p>
+        <p>Moving forward, I want to continue using AI in my communications career, especially with social media, sports media, marketing, graphic design, and video content. I feel more confident experimenting with different tools and using them to make my work more efficient. Overall, this class helped me understand that AI is not a replacement for creativity. It is a tool that can help me develop my ideas and bring them to life.</p>
+      </div>
+    </section>
+
+    <section id="peer-review">
+      <h2>Peer Review &amp; Updates</h2>
+      <p><strong>Reviewer:</strong> Hannah Tyler</p>
+      <p>Hannah's review confirmed that the navigation was easy to follow, the case studies were understandable, the layout worked well on mobile, and the AI Use sections were clear.</p>
+      <p><strong>Changes made after review:</strong></p>
+      <ul>
+        <li>Made Glow Rush easier to find by placing it first in the featured projects section and giving it a clear game link.</li>
+        <li>Improved project navigation and case-study readability by organizing each project into its own card with clear headings and spacing for smaller screens.</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I am interested in opportunities involving digital media marketing, sports media, social media, content creation, graphic design, and communication.</p>
+      <div class="contact-links">
+        <a class="button" href="mailto:Lindsayymk05@gmail.com">Email Me</a>
+        <a class="button" href="https://www.linkedin.com/in/lindsay-kerchner-739661331/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+      </div>
+    </section>
+  </main>
+  <footer><p>© 2026 Lindsay Kerchner | Alvernia University</p></footer>
+</body>
+</html>
